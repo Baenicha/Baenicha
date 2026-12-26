@@ -3,7 +3,7 @@
 I am a final-year Computer Science student at Hogeschool Leiden. 💕 *almost!*
 
 
-### So, what are you currently working on?
+### *So, what are you currently working on?*
 Currently, I am building a personal portfolio website using React.
 
 ### Outside of coding I..
