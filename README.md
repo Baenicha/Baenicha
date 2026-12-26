@@ -3,8 +3,7 @@
 I am a final-year Computer Science student at Hogeschool Leiden. 💕 *almost!*
 
 
-### Baenicha, what are you currently working on?
-*I am working on finishing school.*
+### So, what are you currently working on?
 <br/>Currently, I am building a personal portfolio website using React.
 
 ### Outside of coding I..
