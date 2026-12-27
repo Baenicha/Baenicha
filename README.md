@@ -1,6 +1,6 @@
 ## Hello reader! <3
 
-I am a final-year Computer Science student at Hogeschool Leiden. 💕 *almost!*
+I am a final-year Computer Science student. 💕 *almost!*
 
 
 ### *So, what are you currently working on?*
